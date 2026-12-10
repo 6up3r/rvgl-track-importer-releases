@@ -1,0 +1,106 @@
+name: Track report
+description: A problem with one track the importer converts, as the app shows it or as RVGL draws or races it.
+title: "[folder] Track name"
+labels: ["track report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One report per track and per problem: two problems on one track are two reports.
+        The authors read every report; one they label `accepted` is checked against the game and fixed in a later release. A report edited after it was accepted waits to be read again.
+  - type: input
+    id: track
+    attributes:
+      label: "Track"
+      description: The track's name in the app's list and its RVGL folder, the name of the folder the export wrote under `levels`.
+      placeholder: "[gt2_rome_sh] Rome Short Course"
+    validations:
+      required: true
+  - type: input
+    id: disc
+    attributes:
+      label: "Disc"
+      description: The game and the region of the disc the track was read from, with its serial if you know it.
+      placeholder: "Gran Turismo 2 (PAL), SCES-12380"
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: "App version"
+      description: The importer's version, as its window's title shows it.
+      placeholder: "0.100"
+    validations:
+      required: true
+  - type: dropdown
+    id: direction
+    attributes:
+      label: "Direction"
+      description: The way the track was raced or shown when you saw the problem.
+      options:
+        - "Forward"
+        - "Reversed"
+        - "Both"
+    validations:
+      required: true
+  - type: input
+    id: options
+    attributes:
+      label: "Export options"
+      description: The sky chosen (the game's own, one of RVGL's five, none) and whether pickups were placed.
+      placeholder: "The game's sky, pickups on"
+    validations:
+      required: false
+  - type: input
+    id: rvgl
+    attributes:
+      label: "RVGL version"
+      description: Only when the problem shows in RVGL.
+    validations:
+      required: false
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category"
+      description: What the problem is about.
+      options:
+        - "Textures and colours"
+        - "Objects missing, misplaced or floating"
+        - "Holes in the ground or in the scenery"
+        - "Sky"
+        - "Walls and collision"
+        - "Start grid"
+        - "CPU cars and their line"
+        - "Cars put back on the track, or falling off it"
+        - "Turn arrows and wrong-way warnings"
+        - "Lap counting and positions"
+        - "Pickups"
+        - "Track-select or loading picture"
+        - "The app's preview"
+        - "Other"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: "Where it shows"
+      multiple: true
+      options:
+        - "In the app"
+        - "In RVGL"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "What is wrong"
+      description: What you see, where on the track (the corner, how far after the start line, which side of the road); what the game shows there, or what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots"
+      description: Drop the screenshots here; mark the spot on them if it is small. A screenshot of the same place in the game helps.
+    validations:
+      required: false
