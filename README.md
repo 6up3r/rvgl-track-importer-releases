@@ -41,7 +41,7 @@ Read the disc, browse its circuits, see each one exactly as RVGL will draw it, e
 
 ## 🎮 Supported games
 
-Twenty-one games and 312 tracks, the twin of [RVGL Car Importer](https://github.com/6up3r/rvgl-car-importer-releases), which converts the cars of the same games at the same scale.
+Twenty-one games and 312 tracks, the twin of [RVGL Car Importer](https://github.com/6up3r/rvgl-car-importer-releases), which converts the cars of the same games at the same scale. Every track is scaled to the size of RVGL's cars: a circuit keeps its proportions without being needlessly huge to race.
 
 <table>
   <tr>
@@ -316,6 +316,12 @@ No. It reads your own copy of the disc, an image or the CD in the drive, and con
 <summary><b>Where do the exported tracks go?</b></summary>
 <br>
 Into the <code>levels</code> folder of the destination you choose, usually your RVGL's; the track's picture for RVGL's track selection goes into the <code>gfx</code> folder beside it. Exporting a track again replaces it, after asking.
+</details>
+
+<details>
+<summary><b>How big are the tracks?</b></summary>
+<br>
+Scaled to RVGL's cars. Each circuit is brought to the size at which a car of RVGL sits on its road as a real car sits on the real one, the same scale RVGL Car Importer gives the cars of these games, so a game's cars and its tracks belong together and no track is needlessly huge to race. The tracks of the two RC Revenge games are one and a half times that size.
 </details>
 
 <details>
