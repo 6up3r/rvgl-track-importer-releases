@@ -7,7 +7,7 @@ The tracks RVGL Track Importer converts, by game: each track's RVGL folder, the 
 - **One way**: a step, a drop or a jump no car can take the other way; the track has no Reversed mode.
 - **Open reports**: a user has reported a problem with this track, and the author is working on it.
 
-312 tracks, 0 with an open report.
+367 tracks, 0 with an open report.
 
 ## Destruction Derby
 
@@ -201,8 +201,8 @@ PAL SCES-00001, Japan SLPS-00001, USA SCUS-94300.
 
 | Track | Folder | Reversed | Open reports |
 |---|---|---|---|
-| Beginner / Mid-Level | `rr_beginner` | Generated |  |
-| High-Level / T.T. | `rr_highlevel` | Generated |  |
+| Beginner / Mid-Level | `rr_beginner` | The game's reverse |  |
+| High-Level / T.T. | `rr_highlevel` | The game's reverse |  |
 
 ## Ridge Racer Revolution
 
@@ -222,8 +222,8 @@ Japan SLPS-01801.
 
 | Track | Folder | Reversed | Open reports |
 |---|---|---|---|
-| Beginner / Mid-Level | `rrhs_beginner` | Generated |  |
-| High-Level / T.T. | `rrhs_highlvl` | Generated |  |
+| Beginner / Mid-Level | `rrhs_beginner` | The game's reverse |  |
+| High-Level / T.T. | `rrhs_highlvl` | The game's reverse |  |
 
 ## R4: Ridge Racer Type 4
 
@@ -467,3 +467,79 @@ USA SLUS-00867.
 | Velocity | `rollc2_velocity` | Generated |  |
 | Neuro | `rollc2_neuro` | One way |  |
 | Hydroponics | `rollc2_hydropon` | One way |  |
+
+## Test Drive 6
+
+USA SLUS-00839.
+
+| Track | Folder | Reversed | Open reports |
+|---|---|---|---|
+| Paris | `td6_paris` | The game's reverse |  |
+| New York | `td6_newyork` | The game's reverse |  |
+| Rome | `td6_rome` | The game's reverse |  |
+| Hong Kong | `td6_hongkong` | The game's reverse |  |
+| London | `td6_london` | The game's reverse |  |
+| Pelton Raceway | `td6_pelton` | The game's reverse |  |
+| Ireland | `td6_ireland` | The game's reverse |  |
+| England | `td6_england` | The game's reverse |  |
+| Jordan | `td6_jordan` | The game's reverse |  |
+| Maui | `td6_maui` | The game's reverse |  |
+| Lake Tahoe | `td6_laketahoe` | The game's reverse |  |
+| Cape Hatteras | `td6_hatteras` | The game's reverse |  |
+| Switzerland | `td6_switzland` | The game's reverse |  |
+| Egypt | `td6_egypt` | The game's reverse |  |
+| Newcastle | `td6_newcastle` | The game's reverse |  |
+| Italy | `td6_italy` | The game's reverse |  |
+| Caribbean | `td6_caribbean` | The game's reverse |  |
+
+## F1 2000 - Championship Edition
+
+PlayStation 2, USA SLUS-20103.
+
+| Track | Folder | Reversed | Open reports |
+|---|---|---|---|
+| Albert Park | `f12000_albert` | Generated |  |
+| Interlagos | `f12000_interlag` | Generated |  |
+| Imola | `f12000_imola` | Generated |  |
+| Silverstone | `f12000_silverst` | Generated |  |
+| Catalunya | `f12000_catalun` | Generated |  |
+| Nurburgring | `f12000_nurburg` | Generated |  |
+| Monaco | `f12000_monaco` | Generated |  |
+| Gilles Villeneuve | `f12000_montreal` | Generated |  |
+| Magny Cours | `f12000_magny` | Generated |  |
+| A1-Ring | `f12000_a1ring` | Generated |  |
+| Hockenheim | `f12000_hockenh` | Generated |  |
+| Hungaroring | `f12000_hungaro` | Generated |  |
+| Spa Francorchamps | `f12000_spa` | Generated |  |
+| Monza | `f12000_monza` | Generated |  |
+| Indianapolis | `f12000_indy` | Generated |  |
+| Suzuka | `f12000_suzuka` | Generated |  |
+| Sepang | `f12000_sepang` | Generated |  |
+
+## NASCAR Rumble
+
+USA SLUS-01068.
+
+| Track | Folder | Reversed | Open reports |
+|---|---|---|---|
+| Copper Canyon | `nrumble_copper` | Generated |  |
+| Golden Rule | `nrumble_golden` | Generated |  |
+| Silver Falls | `nrumble_silver` | Generated |  |
+| Night Flight | `nrumble_night` | Generated |  |
+| Urban Decay | `nrumble_urban` | Generated |  |
+| Ship Shape | `nrumble_ship` | Generated |  |
+| Fowl Play | `nrumble_fowl` | Generated |  |
+| Crawdad Crossing | `nrumble_crawdad` | Generated |  |
+| Hog Hollow | `nrumble_hog` | Generated |  |
+| Blast Off | `nrumble_blast` | Generated |  |
+| Rip Tide | `nrumble_riptide` | Generated |  |
+| Dog Tired | `nrumble_dog` | Generated |  |
+| Stoney Creek | `nrumble_stoney` | Generated |  |
+| High Noon | `nrumble_noon` | Generated |  |
+| Kirk Rock | `nrumble_kirk` | Generated |  |
+| Rajin Cajun | `nrumble_cajun` | Generated |  |
+| Big Easy | `nrumble_bigeasy` | Generated |  |
+| Swamp Romp | `nrumble_swamp` | Generated |  |
+| Velodrome | `nrumble_velo` | Generated |  |
+| Road to Ruin | `nrumble_ruin` | Generated |  |
+| Circus Minimus | `nrumble_circus` | Generated |  |

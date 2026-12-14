@@ -22,7 +22,7 @@ Read the disc, browse its circuits, see each one exactly as RVGL will draw it, e
   <a href="#-faq"><b>FAQ</b></a>
 </p>
 
-<img src="media/hero.gif" alt="One second of each of the 21 games' converted tracks raced in RVGL, oldest game first: Ridge Racer, Destruction Derby, Ridge Racer Revolution, The Need for Speed, Destruction Derby 2, Need for Speed II, TOCA Touring Car Championship, Gran Turismo, Need for Speed III: Hot Pursuit, R4: Ridge Racer Type 4, Ridge Racer High Spec Ver., TOCA 2 Touring Cars, Rollcage, Need for Speed: High Stakes, Gran Turismo 2, Rollcage Stage II, Need for Speed: Porsche Unleashed, Destruction Derby Raw, TOCA World Touring Cars, RC Revenge, RC Revenge Pro" width="800">
+<img src="media/hero.gif" alt="One second of each of the 24 games' converted tracks raced in RVGL, oldest game first: Ridge Racer, Destruction Derby, Ridge Racer Revolution, The Need for Speed, Destruction Derby 2, Need for Speed II, TOCA Touring Car Championship, Gran Turismo, Need for Speed III: Hot Pursuit, R4: Ridge Racer Type 4, Ridge Racer High Spec Ver., TOCA 2 Touring Cars, Rollcage, Need for Speed: High Stakes, Test Drive 6, Gran Turismo 2, NASCAR Rumble, Rollcage Stage II, Need for Speed: Porsche Unleashed, Destruction Derby Raw, TOCA World Touring Cars, RC Revenge, RC Revenge Pro, F1 2000 - Championship Edition" width="800">
 
 </div>
 
@@ -34,74 +34,79 @@ Read the disc, browse its circuits, see each one exactly as RVGL will draw it, e
 <table>
   <tr>
     <td align="center" width="33%"><h3>💿 1. Open your disc</h3>A disc image (<code>.cue</code>/<code>.bin</code>, <code>.iso</code>, <code>.img</code>), the CD in the drive or a folder of the disc's files. The app ships no game data.</td>
-    <td align="center" width="33%"><h3>🔍 2. Pick a track</h3>Every race circuit on the disc, shown in a real-time preview as RVGL will draw it: <b>312 tracks</b> from the 21 supported games.</td>
-    <td align="center" width="33%"><h3>🏎️ 3. Export to RVGL</h3>The world with the game's textures and colours, its walls, a start grid for RVGL's 16 cars, the race data the CPU cars drive by, pickups, the game's sky and its pictures, straight into RVGL's <code>levels</code> folder.</td>
+    <td align="center" width="33%"><h3>🔍 2. Pick a track</h3>Every race circuit on the disc, shown in a real-time preview as RVGL will draw it: <b>367 tracks</b> from the 24 supported games.</td>
+    <td align="center" width="33%"><h3>🏎️ 3. Export to RVGL</h3>The world with the game's textures and colours, its walls, a start grid for RVGL's 16 cars, the race data the CPU cars drive by, pickups, replay cameras, the game's sky and its pictures, straight into RVGL's <code>levels</code> folder.</td>
   </tr>
 </table>
 
 ## 🎮 Supported games
 
-Twenty-one games and 312 tracks, the twin of [RVGL Car Importer](https://github.com/6up3r/rvgl-car-importer-releases), which converts the cars of the same games at the same scale. Every track is scaled to the size of RVGL's cars: a circuit keeps its proportions without being needlessly huge to race.
+Twenty-four games and 367 tracks, the twin of [RVGL Car Importer](https://github.com/6up3r/rvgl-car-importer-releases), which converts cars of these games at the same scale. Every track is scaled to the size of RVGL's cars, so a circuit keeps its proportions without being needlessly huge to race; a slider makes it larger if you want it so.
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="media/rr.gif" alt="Ridge Racer's Beginner / Mid-Level course in RVGL: a red car races with the pack from the city straight into the lit tunnel under its lattice roof" width="100%"><h3>Ridge Racer</h3><sub>PlayStation · Europe SCES-00001, Japan SLPS-00001, USA SCUS-94300</sub><br><br>
+    <td width="33%" valign="top"><img src="media/rr.gif" alt="Ridge Racer's Beginner / Mid-Level course in RVGL: a red car starts from the ramp beside the packed grandstand and races down between the skyscrapers" width="100%"><h3>Ridge Racer</h3><sub>PlayStation · Europe SCES-00001, Japan SLPS-00001, USA SCUS-94300</sub><br><br>
       The course in its <b>2 layouts</b>: the short one of Beginner and Mid-Level and the long one of High-Level and T.T.
       <ul>
         <li>the hotel, the skyscrapers, the lighthouse, the billboards and the flyovers where the game places them</li>
-        <li>each layout raced the other way too</li>
+        <li>started on the ramp, as in the game</li>
+        <li><b>the game's own reverse</b>, its extra races run from the beach</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/dd.gif" alt="Destruction Derby's Speedway I in RVGL: a blue-and-white car in the pack sweeps through curves lined with red-and-white kerbs, grandstands and city towers" width="100%"><h3>Destruction Derby</h3><sub>PlayStation · Europe SCES-00008, USA SCUS-94302</sub><br><br>
+    <td width="33%" valign="top"><img src="media/dd.gif" alt="Destruction Derby's Speedway I in RVGL: a blue-and-white car follows the pack between red-and-white walls, past the crowded grandstands" width="100%"><h3>Destruction Derby</h3><sub>PlayStation · Europe SCES-00008, USA SCUS-94302</sub><br><br>
       <b>11 tracks</b>: both layouts of Speedway, Crossover, Ocean Drive, Cactus Creek and City Heat, and Ruined Monastery.
       <ul>
         <li>the layouts laid out by the game's own setup code</li>
         <li><b>the game's own reverse</b> on ten of them</li>
         <li>the night of Crossover, Cactus Creek and City Heat; the two arenas are left out</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/rrr.gif" alt="Ridge Racer Revolution's Novice course in RVGL: a red car runs the seaside road between palm trees and a white beach, past a monster truck" width="100%"><h3>Ridge Racer Revolution</h3><sub>PlayStation · Europe SCES-00242, Japan SLPS-00150, USA SLUS-00214</sub><br><br>
+    <td width="33%" valign="top"><img src="media/rrr.gif" alt="Ridge Racer Revolution's Novice course in RVGL: a red car leaves the lit tunnel for the seaside road, between palm trees and beach huts" width="100%"><h3>Ridge Racer Revolution</h3><sub>PlayStation · Europe SCES-00242, Japan SLPS-00150, USA SLUS-00214</sub><br><br>
       All <b>5 courses</b>: Novice, Intermediate, Expert and the two extra courses.
       <ul>
         <li><b>the game's own reverse race</b> on each</li>
+        <li>the buildings, gantries and signs along the road, each direction its own</li>
         <li>the grandstands of the start straight with their crowd</li>
       </ul></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><img src="media/nfs1.gif" alt="The Need for Speed's Rusty Springs in RVGL: a white car drives under a gantry onto a desert road with red cliffs and cacti" width="100%"><h3>The Need for Speed</h3><sub>PlayStation · Europe SLES-00223, USA SLUS-00204</sub><br><br>
+    <td width="33%" valign="top"><img src="media/nfs1.gif" alt="The Need for Speed's Rusty Springs in RVGL: a car starts with the pack and drives under the gantry onto a desert road with red cliffs and cacti" width="100%"><h3>The Need for Speed</h3><sub>PlayStation · Europe SLES-00223, USA SLUS-00204</sub><br><br>
       <b>15 tracks</b>: the circuits Rusty Springs, Autumn Valley, Vertigo Ridge and Lost Vegas, the hidden Lunar Springs and Oasis Springs, and City, Coastal and Alpine in three segments each.
       <ul>
         <li>the open-road segments as <b>RVGL sprint tracks</b>, one run from end to end</li>
+        <li>the waterfalls run, the flags wave, the neon signs flash</li>
         <li>every track raced the other way too</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/dd2.gif" alt="Destruction Derby 2's Pine Hills Raceway in RVGL: a white car pulls away from a tangle of cars into a wide turn under the grandstands" width="100%"><h3>Destruction Derby 2</h3><sub>PlayStation · Europe SLES-00299, USA SCUS-94350</sub><br><br>
+    <td width="33%" valign="top"><img src="media/dd2.gif" alt="Destruction Derby 2's Pine Hills Raceway in RVGL: a white car takes a banked turn and runs under the Wild Bill's gantry" width="100%"><h3>Destruction Derby 2</h3><sub>PlayStation · Europe SLES-00299, USA SCUS-94350</sub><br><br>
       All <b>7 race circuits</b>, from Pine Hills Raceway to S.C.A. Motorplex.
       <ul>
         <li>the pit lanes open to drive, a lap through them still counted</li>
         <li>trees and spectators turned towards the camera as the game turns them</li>
         <li>every circuit raced the other way too; the bowls are left out</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/nfs2.gif" alt="Need for Speed II's Proving Grounds in RVGL: a dark car on a wide road under a stormy sky, a stranded ship beside the road" width="100%"><h3>Need for Speed II</h3><sub>PlayStation · Europe SLES-00658, USA SLUS-00276</sub><br><br>
+    <td width="33%" valign="top"><img src="media/nfs2.gif" alt="Need for Speed II's Monolithic Studios in RVGL: a black car leaves a studio tunnel past a blue ring of planets, towards a film set of green and red towers" width="100%"><h3>Need for Speed II</h3><sub>PlayStation · Europe SLES-00658, USA SLUS-00276</sub><br><br>
       All <b>7 circuits</b>: Proving Grounds, Outback, North Country, Pacific Spirit, Mediterraneo, Mystic Peaks and Monolithic Studios.
       <ul>
+        <li>its trains, boats, windmills, shuttles and flying cars move</li>
         <li>every circuit raced the other way too, which the game never does</li>
       </ul></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><img src="media/toca.gif" alt="TOCA Touring Car Championship's Donington GP in RVGL: a red car in the pack on green parkland with blue-and-white kerbs" width="100%"><h3>TOCA Touring Car Championship</h3><sub>PlayStation · Europe SLES-00376; TOCA Championship Racing, USA SLUS-00611</sub><br><br>
+    <td width="33%" valign="top"><img src="media/toca.gif" alt="TOCA Touring Car Championship's Donington GP in RVGL: a red-and-white car starts in the pack on the straight with blue-and-white kerbs" width="100%"><h3>TOCA Touring Car Championship</h3><sub>PlayStation · Europe SLES-00376; TOCA Championship Racing, USA SLUS-00611</sub><br><br>
       All <b>10 circuits</b>: the nine of the 1997 British championship and the secret Lavaland.
       <ul>
         <li>the pit lanes open to drive, a lap through them still counted</li>
         <li>the game's sky dome and its light, measured circuit by circuit</li>
         <li>every circuit raced the other way too</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/gt1.gif" alt="Gran Turismo's High Speed Ring in RVGL: a red car leaves the sponsor-lined start onto a straight between pine trees and grandstands" width="100%"><h3>Gran Turismo</h3><sub>PlayStation · Europe SCES-00984, USA v1.0 SCUS-94194</sub><br><br>
+    <td width="33%" valign="top"><img src="media/gt1.gif" alt="Gran Turismo's High Speed Ring in RVGL: a red car and its rivals leave the chequered start line between sponsor boards and grandstands" width="100%"><h3>Gran Turismo</h3><sub>PlayStation · Europe SCES-00984, USA v1.0 SCUS-94194</sub><br><br>
       All <b>11 circuits</b>: the ten courses and the Test Course.
       <ul>
         <li><b>the game's own «II»</b> as the Reversed mode of each of the ten courses</li>
         <li>the trees and the billboards as the game draws them</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/nfs3.gif" alt="Need for Speed III's Hometown in RVGL: a yellow car races a black car on an autumn country road with white fences" width="100%"><h3>Need for Speed III: Hot Pursuit</h3><sub>PlayStation · Europe SLES-01154, USA SLUS-00620</sub><br><br>
+    <td width="33%" valign="top"><img src="media/nfs3.gif" alt="Need for Speed III's Atlantica in RVGL: a yellow car races through a white seaside city, between palm trees and the water" width="100%"><h3>Need for Speed III: Hot Pursuit</h3><sub>PlayStation · Europe SLES-01154, USA SLUS-00620</sub><br><br>
       All <b>14 tracks</b>: the nine of the game, from Hometown to Empire City, and the five bonus tracks, from The Room to Scorpio-7.
       <ul>
+        <li>Atlantica's airship and monorails, Empire City's trains and helicopters, The Summit's cable cars move</li>
         <li>every track raced the other way too</li>
       </ul></td>
   </tr>
@@ -109,19 +114,19 @@ Twenty-one games and 312 tracks, the twin of [RVGL Car Importer](https://github.
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="media/r4.gif" alt="R4's Wonderhill in RVGL: a yellow car chases the pack at dusk under a cable-stayed bridge" width="100%"><h3>R4: Ridge Racer Type 4</h3><sub>PlayStation · Japan SLPS-01800, USA SLUS-00797, Europe SCES-01706</sub><br><br>
+    <td width="33%" valign="top"><img src="media/r4.gif" alt="R4's Wonderhill in RVGL: a yellow car starts at dusk side by side with two rivals and reaches the cable-stayed bridge" width="100%"><h3>R4: Ridge Racer Type 4</h3><sub>PlayStation · Japan SLPS-01800, USA SLUS-00797, Europe SCES-01706</sub><br><br>
       All <b>8 courses</b>, from Helter Skelter to Shooting Hoops.
       <ul>
         <li>each course at the scale of the cars the twin app converts</li>
         <li>every course raced the other way too, which the game never does</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/rrhs.gif" alt="Ridge Racer High Spec Ver.'s Beginner / Mid-Level course in RVGL: a car climbs the blue-grey road along green cliffs towards the cable-stayed bridge" width="100%"><h3>Ridge Racer High Spec Ver.</h3><sub>PlayStation · Japan SLPS-01801 (R4's bonus disc)</sub><br><br>
+    <td width="33%" valign="top"><img src="media/rrhs.gif" alt="Ridge Racer High Spec Ver.'s Beginner / Mid-Level course in RVGL: a red-and-green car runs along green cliffs and over the cable-stayed bridge" width="100%"><h3>Ridge Racer High Spec Ver.</h3><sub>PlayStation · Japan SLPS-01801 (R4's bonus disc)</sub><br><br>
       Ridge Racer's course redrawn, in the same <b>2 layouts</b>.
       <ul>
-        <li>each layout raced the other way too</li>
+        <li>started on the ramp, as in the game, with <b>the game's own reverse</b></li>
         <li>without the game's own sky: choose one of RVGL's five</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/toca2.gif" alt="TOCA 2's Thruxton in RVGL: a car in the pack on dark tarmac through open green fields" width="100%"><h3>TOCA 2 Touring Cars</h3><sub>PlayStation · Europe SLES-01542; TOCA 2 Touring Car Challenge, USA SLUS-00996</sub><br><br>
+    <td width="33%" valign="top"><img src="media/toca2.gif" alt="TOCA 2's Thruxton in RVGL: a car passes the pack in the first corner and leads through open green fields" width="100%"><h3>TOCA 2 Touring Cars</h3><sub>PlayStation · Europe SLES-01542; TOCA 2 Touring Car Challenge, USA SLUS-00996</sub><br><br>
       All <b>15 circuits</b>: the eleven layouts of the 1998 British championship, Oulton Park's Island among them, and the four bonus circuits.
       <ul>
         <li>the pit lanes open to drive, a lap through them still counted</li>
@@ -135,27 +140,48 @@ Twenty-one games and 312 tracks, the twin of [RVGL Car Importer](https://github.
         <li>raced on the floor of the game's tubes</li>
         <li>eleven of them the other way too; four have a jump that only goes one way</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/nfs4.gif" alt="High Stakes' Route Adonf in RVGL: a blue car beside a white open-wheeler between the stone walls of a mountain village" width="100%"><h3>Need for Speed: High Stakes</h3><sub>PlayStation · USA SLUS-00826, Europe (Road Challenge) SLES-01788, SLES-01789</sub><br><br>
+    <td width="33%" valign="top"><img src="media/nfs4.gif" alt="High Stakes' Kindiak Park in RVGL: the race starts beside a steam train that runs along the forest road" width="100%"><h3>Need for Speed: High Stakes</h3><sub>PlayStation · USA SLUS-00826, Europe (Road Challenge) SLES-01788, SLES-01789</sub><br><br>
       All <b>10 circuits</b>: Landstrasse, Route Adonf, Kindiak Park, Durham Road, Celtic Ruins, Dolphin Cove, Snowy Ridge and the three Raceways.
       <ul>
+        <li>Kindiak Park's trains, Route Adonf's balloons and Snowy Ridge's cable cars move</li>
         <li>the normal version of each, not its weather or night one</li>
         <li>every circuit raced the other way too</li>
       </ul></td>
-    <td width="33%" valign="top"><img src="media/gt2.gif" alt="Gran Turismo 2's Rome Short Course in RVGL: a red car on the street circuit past trees, barriers and the Colosseum" width="100%"><h3>Gran Turismo 2</h3><sub>PlayStation · disc 2 · Europe SCES-12380, Japan SCPS-10117, USA SCUS-94488 v1.0, v1.1, v1.2</sub><br><br>
+    <td width="33%" valign="top"><img src="media/td6.gif" alt="Test Drive 6's Paris in RVGL: a blue Viper with white stripes turns with the pack and drives under the Eiffel Tower" width="100%"><h3>Test Drive 6</h3><sub>PlayStation · USA SLUS-00839</sub><br><br>
+      All <b>17 courses</b>: Paris, New York, Rome, Hong Kong and London, and twelve circuits, from Pelton Raceway to the Caribbean.
+      <ul>
+        <li>the five cities as <b>RVGL sprint tracks</b>, with their side streets raced</li>
+        <li><b>the game's own backward race</b> on each, with its own light, sky and textures</li>
+        <li>the traffic, the police and what cars knock over are left out</li>
+      </ul></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><img src="media/gt2.gif" alt="Gran Turismo 2's Rome Short Course in RVGL: a red car on the street circuit past trees, sponsor boards and the Colosseum" width="100%"><h3>Gran Turismo 2</h3><sub>PlayStation · disc 2 · Europe SCES-12380, Japan SCPS-10117, USA SCUS-94488 v1.0, v1.1, v1.2</sub><br><br>
       <b>28 courses</b>: the 27 closed courses and Pikes Peak Hill Climb.
       <ul>
         <li><b>the game's own Reverse</b> on 25 courses</li>
         <li>Pikes Peak as an <b>RVGL sprint track</b>, the Downhill as its Reversed mode</li>
         <li>the road split finely enough for RVGL's pickup lights</li>
       </ul></td>
-  </tr>
-  <tr>
+    <td width="33%" valign="top"><img src="media/nrumble.gif" alt="NASCAR Rumble's Copper Canyon in RVGL: a yellow stock car runs between red rocks and pines into a green-tiled tunnel" width="100%"><h3>NASCAR Rumble</h3><sub>PlayStation · USA SLUS-01068</sub><br><br>
+      All <b>21 tracks</b>: three in each of the six regions and the three Bonus ones.
+      <ul>
+        <li>the shortcuts open to drive</li>
+        <li>its objects turn and its water runs</li>
+        <li>every track raced the other way too, which the game never does</li>
+        <li>the power-ups and what cars break through are left out</li>
+      </ul></td>
     <td width="33%" valign="top"><img src="media/rollcage2.gif" alt="Rollcage Stage II's Full Force in RVGL: a yellow car and its rivals cross a red canyon under a crimson sky" width="100%"><h3>Rollcage Stage II</h3><sub>PlayStation · USA SLUS-00867</sub><br><br>
       <b>19 race courses</b> of the game's twenty.
       <ul>
         <li>raced on the floor of the game's tubes</li>
         <li>fifteen of them the other way too; four have a drop or a jump that only goes one way</li>
       </ul></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="33%" valign="top"><img src="media/nfs5.gif" alt="Porsche Unleashed's Riviera in RVGL: an orange car in traffic on a harbour road between the sea and ochre buildings" width="100%"><h3>Need for Speed: Porsche Unleashed</h3><sub>PlayStation · USA SLUS-01104, Europe (Porsche 2000) SLES-02689, SLES-02700</sub><br><br>
       <b>53 tracks</b>: the 20 of its five areas and the three circuits, in the Modern era and in their Golden and Classic versions.
       <ul>
@@ -168,17 +194,14 @@ Twenty-one games and 312 tracks, the twin of [RVGL Car Importer](https://github.
         <li>seventeen of them the other way too; eight have a step or a jump that only goes one way</li>
         <li>the arenas are left out</li>
       </ul></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
     <td width="33%" valign="top"><img src="media/wtc.gif" alt="TOCA World Touring Cars' Suzuka in RVGL: a red-and-white car through curves edged by sand traps and red kerbs" width="100%"><h3>TOCA World Touring Cars</h3><sub>PlayStation · Europe SLES-02572</sub><br><br>
       All <b>23 circuits</b>, from Silverstone to Catalunya by way of Bathurst, Suzuka and Laguna Seca.
       <ul>
         <li>the pit lanes open to drive, a lap through them still counted</li>
         <li>every circuit raced the other way too</li>
       </ul></td>
+  </tr>
+  <tr>
     <td width="33%" valign="top"><img src="media/rcr.gif" alt="RC Revenge's Trials from the Crypt in RVGL: an RC buggy races through a haunted graveyard of twisted trees and tombs" width="100%"><h3>RC Revenge</h3><sub>PlayStation · USA SLUS-01168</sub><br><br>
       All <b>15 land tracks</b>.
       <ul>
@@ -192,14 +215,21 @@ Twenty-one games and 312 tracks, the twin of [RVGL Car Importer](https://github.
         <li><b>the game's own reverse</b> on each</li>
         <li>the boat races are left out</li>
       </ul></td>
+    <td width="33%" valign="top"><img src="media/f12000.gif" alt="F1 2000's Monaco in RVGL: a red and a yellow Formula 1 car side by side past the palaces and the grandstand full of spectators" width="100%"><h3>F1 2000 - Championship Edition</h3><sub>PlayStation 2 · USA SLUS-20103</sub><br><br>
+      All <b>17 circuits</b> of the 2000 championship, from Albert Park to Sepang.
+      <ul>
+        <li>the spectators in the stands</li>
+        <li>the pit lanes open to drive, a lap through them still counted</li>
+        <li>every circuit raced the other way too, which the game never does</li>
+      </ul></td>
   </tr>
 </table>
 
-296 of the 312 tracks race both ways in RVGL's Reversed mode: 83 carry the game's own reverse course, with its own mesh, walls and start grid where the game changes them; the others are the same track the other way, with a start grid, CPU lines, turn arrows and pickups made for that direction. Sixteen tracks have a step, a drop or a jump no car can take backwards and race one way only. Every track is listed in [COMPATIBILITY.md](COMPATIBILITY.md).
+351 of the 367 tracks race both ways in RVGL's Reversed mode: 104 carry the game's own reverse course, with its own mesh, walls and start grid where the game changes them; the others are the same track the other way, with a start grid, CPU lines, turn arrows and pickups made for that direction. Sixteen tracks have a step, a drop or a jump no car can take backwards and race one way only. Every track is listed in [COMPATIBILITY.md](COMPATIBILITY.md).
 
 More games are to come.
 
-<p align="center"><img src="media/overview.png" alt="The app's window on Gran Turismo 2's Laguna Seca Raceway, the camera along the track with the AI nodes and the start grid drawn; under it one frame of a converted track raced in RVGL from each of the twenty-one games, named by game and track" width="900"></p>
+<p align="center"><img src="media/overview.png" alt="The app's window on Gran Turismo 2's Laguna Seca Raceway, the camera along the track with the AI nodes and the start grid drawn, the track size slider under it; below, one frame of a converted track raced in RVGL from each of the twenty-four games, named by game and track" width="900"></p>
 
 ## 🎬 A tour of the app
 
@@ -217,12 +247,20 @@ More games are to come.
     <td width="50%"><h3>Ride along the track</h3>«Camera along the track» runs the whole lap at road level; the slider or the wheel moves it.</td>
   </tr>
   <tr>
-    <td width="50%"><h3>Check the race before you race</h3>AI nodes, position nodes, zones, triggers, pickups, the start grid of RVGL's 16 cars with its pole, and the collision, each drawn over the track.</td>
+    <td width="50%"><h3>Check the race before you race</h3>AI nodes, position nodes, zones, triggers, pickups, the start grid of RVGL's 16 cars with its pole, the replay cameras and the collision, each drawn over the track.</td>
     <td width="50%"><img src="media/racedata.gif" alt="Laguna Seca Raceway's start in the preview with the AI nodes and the numbered start grid, then the collision surfaces with their legend, switched on" width="100%"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="media/export.gif" alt="The whole window: Export track is clicked, the track gets its EXPORTED badge, the button becomes Re-export track and the status bar confirms the export" width="100%"></td>
-    <td width="50%"><h3>One-click export</h3>Choose the destination, the sky (the game's own, one of RVGL's five, or none) and whether to place pickups; <b>Export track</b> writes the track, <b>Export all</b> every track of the disc after one confirmation.</td>
+    <td width="50%"><img src="media/cameras.gif" alt="Laguna Seca Raceway with the Cameras box ticked: the numbered replay cameras stand along the road, and the view rides past them" width="100%"></td>
+    <td width="50%"><h3>See the replay cameras</h3>Every track gets replay cameras, both ways. «Cameras» shows where each one stands and the stretch of road it shows.</td>
+  </tr>
+  <tr>
+    <td width="50%"><h3>Choose how big it is</h3>From 1x, the size of RVGL's cars, up to the most RVGL takes for that track; the cars keep theirs. Beside the slider stands the length you will read in RVGL.</td>
+    <td width="50%"><img src="media/size.gif" alt="Rome Short Course's start in the preview while the size slider moves: from 1.00x, lap 378 m, to 4.90x, lap 1858 m; the road grows and the start grid's places keep their size" width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="media/export.gif" alt="The whole window: Export track is clicked, the track gets its EXPORTED badge and the button becomes Re-export track" width="100%"></td>
+    <td width="50%"><h3>One-click export</h3>Choose the destination, the size, the sky (the game's own, one of RVGL's five, or none) and whether to place pickups; <b>Export track</b> writes the track, <b>Export all</b> every track of the disc after one confirmation.</td>
   </tr>
   <tr>
     <td width="50%"><h3>A guided tour, in 13 languages</h3>At the first start, and from <b>? &gt; Guided tour...</b> at any time, the app walks you through its window, in your system's language.</td>
@@ -259,11 +297,11 @@ The libraries .NET lists for self-contained apps, which desktop distributions us
 </details>
 
 > [!TIP]
-> The app does not update itself: a new version comes out here, and its number is in the window's title.
+> From 0.150 on the app tells you when a new version is out and updates itself if you say so. 0.100 does not: download this version by hand, and export again the tracks you made with 0.100 to get their fixes.
 
 ## 🛠️ Reporting a problem
 
-Three hundred and twelve tracks are more than anyone can drive in every corner, both ways: your reports are how they get fixed. Before reporting, download the latest release: the problem may already be fixed.
+Three hundred and sixty-seven tracks are more than anyone can drive in every corner, both ways: your reports are how they get fixed. Before reporting, download the latest release: the problem may already be fixed.
 
 ### 🛣️ A track looks or races wrong
 
@@ -301,13 +339,16 @@ No. It reads your own copy of the disc, an image or the CD in the drive, and con
 - **TOCA 2 Touring Cars**, PlayStation: Europe SLES-01542; TOCA 2 Touring Car Challenge, USA SLUS-00996.
 - **Rollcage**, PlayStation: USA SLUS-00800.
 - **Need for Speed: High Stakes**, PlayStation: USA SLUS-00826, Europe (Road Challenge) SLES-01788, SLES-01789.
+- **Test Drive 6**, PlayStation: USA SLUS-00839.
 - **Gran Turismo 2**, PlayStation: disc 2, Europe SCES-12380, Japan SCPS-10117, USA SCUS-94488 v1.0, v1.1, v1.2.
+- **NASCAR Rumble**, PlayStation: USA SLUS-01068.
 - **Rollcage Stage II**, PlayStation: USA SLUS-00867.
 - **Need for Speed: Porsche Unleashed**, PlayStation: USA SLUS-01104, Europe (Porsche 2000) SLES-02689, SLES-02700.
 - **Destruction Derby Raw**, PlayStation: Europe SCES-02060, USA SLUS-00912.
 - **TOCA World Touring Cars**, PlayStation: Europe SLES-02572.
 - **RC Revenge**, PlayStation: USA SLUS-01168.
 - **RC Revenge Pro**, PlayStation 2: USA SLUS-20153.
+- **F1 2000 - Championship Edition**, PlayStation 2: USA SLUS-20103.
 
 «? > Compatible games» in the app lists them with their serials; a disc it does not read is refused with that list.
 </details>
@@ -322,6 +363,8 @@ Into the <code>levels</code> folder of the destination you choose, usually your 
 <summary><b>How big are the tracks?</b></summary>
 <br>
 Scaled to RVGL's cars. Each circuit is brought to the size at which a car of RVGL sits on its road as a real car sits on the real one, the same scale RVGL Car Importer gives the cars of these games, so a game's cars and its tracks belong together and no track is needlessly huge to race. The tracks of the two RC Revenge games are one and a half times that size.
+<br><br>
+Want them larger? The «Track size» slider goes up to the most RVGL takes for that track, and the length beside it is the one RVGL will show. «Export all» gives every track the size chosen, or its own largest where that is less.
 </details>
 
 <details>
@@ -333,7 +376,7 @@ With RVGL's own <b>Reversed</b> mode in its track selection. The app's list says
 <details>
 <summary><b>Can the CPU cars race these tracks?</b></summary>
 <br>
-Yes. Every track comes with a start grid for RVGL's 16 cars, the lines the CPU cars follow, lap counting, turn arrows, the boxes that put a car that left the track back on it, and pickups if you ask for them.
+Yes. Every track comes with a start grid for RVGL's 16 cars, the lines the CPU cars follow, lap counting, turn arrows, the boxes that put a car that left the track back on it, replay cameras, and pickups if you ask for them.
 </details>
 
 <details>
@@ -345,7 +388,7 @@ The list of the track's files with their SHA-256, signed by the app. When the de
 <details>
 <summary><b>Where does the app keep its settings?</b></summary>
 <br>
-In <code>settings.txt</code> of your application data folder (<code>%APPDATA%\rvgl-track-importer</code> on Windows, <code>~/.config/rvgl-track-importer</code> on Linux).
+In <code>settings.txt</code> of your application data folder (<code>%APPDATA%\rvgl-track-importer</code> on Windows, <code>~/.config/rvgl-track-importer</code> on Linux, <code>~/Library/Application Support/rvgl-track-importer</code> on macOS).
 </details>
 
 <div align="center">

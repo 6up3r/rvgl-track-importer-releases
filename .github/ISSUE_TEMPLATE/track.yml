@@ -29,7 +29,7 @@ body:
     attributes:
       label: "App version"
       description: The importer's version, as its window's title shows it.
-      placeholder: "0.100"
+      placeholder: "0.150"
     validations:
       required: true
   - type: dropdown
@@ -47,8 +47,8 @@ body:
     id: options
     attributes:
       label: "Export options"
-      description: The sky chosen (the game's own, one of RVGL's five, none) and whether pickups were placed.
-      placeholder: "The game's sky, pickups on"
+      description: The track's size, the sky chosen (the game's own, one of RVGL's five, none) and whether pickups were placed.
+      placeholder: "1x, the game's sky, pickups on"
     validations:
       required: false
   - type: input
