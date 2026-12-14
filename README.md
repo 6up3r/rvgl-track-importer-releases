@@ -266,6 +266,10 @@ More games are to come.
     <td width="50%"><h3>A guided tour, in 13 languages</h3>At the first start, and from <b>? &gt; Guided tour...</b> at any time, the app walks you through its window, in your system's language.</td>
     <td width="50%"><img src="media/tour.gif" alt="The guided tour on TOCA World Touring Cars' disc steps through the window's controls, one popup after another" width="100%"></td>
   </tr>
+  <tr>
+    <td width="50%"><img src="media/whatsnew.gif" alt="The What's new window over the app, the notes of version 0.150 scrolled from the three new games to the fixes" width="100%"></td>
+    <td width="50%"><h3>What's new, and updates</h3>After an update the app shows once what changed; <b>? &gt; What's new...</b> shows it again. At start, and from <b>File &gt; Check for updates...</b>, it tells you when a new version is out and puts it in place if you say so.</td>
+  </tr>
 </table>
 
 ## 📦 Download
