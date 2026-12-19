@@ -1,3 +1,8 @@
+# RVGL Track Importer is deprecated: use RVGL Importer
+
+> [!IMPORTANT]
+> **RVGL Track Importer is deprecated: it is now part of [RVGL Importer](https://github.com/6up3r/rvgl-importer-releases)**, one app for cars and tracks, with a redesigned window. This app gets no more games: 0.150 is its last version that converts, and its last update, 0.151, only shows a notice that points to RVGL Importer and closes. **[Download RVGL Importer](https://github.com/6up3r/rvgl-importer-releases#download)**, then delete this app: RVGL Importer picks up your settings and still recognises the tracks you exported.
+
 <div align="center">
 
 <img src="media/banner.png" alt="RVGL Track Importer: race tracks from other games for RVGL" width="100%">
@@ -25,9 +30,6 @@ Read the disc, browse its circuits, see each one exactly as RVGL will draw it, e
 <img src="media/hero.gif" alt="One second of each of the 24 games' converted tracks raced in RVGL, oldest game first: Ridge Racer, Destruction Derby, Ridge Racer Revolution, The Need for Speed, Destruction Derby 2, Need for Speed II, TOCA Touring Car Championship, Gran Turismo, Need for Speed III: Hot Pursuit, R4: Ridge Racer Type 4, Ridge Racer High Spec Ver., TOCA 2 Touring Cars, Rollcage, Need for Speed: High Stakes, Test Drive 6, Gran Turismo 2, NASCAR Rumble, Rollcage Stage II, Need for Speed: Porsche Unleashed, Destruction Derby Raw, TOCA World Touring Cars, RC Revenge, RC Revenge Pro, F1 2000 - Championship Edition" width="800">
 
 </div>
-
-> [!IMPORTANT]
-> **RVGL Track Importer is deprecated: it is now part of [RVGL Importer](https://github.com/6up3r/rvgl-importer-releases)**, one app for cars and tracks, with a redesigned window. This app gets no more games: 0.150 is its last version that converts, and its last update, 0.151, only shows a notice that points to RVGL Importer and closes. **[Download RVGL Importer](https://github.com/6up3r/rvgl-importer-releases#download)**, then delete this app: RVGL Importer picks up your settings and still recognises the tracks you exported.
 
 ## 🏁 What it does
 
