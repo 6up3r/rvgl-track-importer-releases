@@ -7,6 +7,11 @@
 
 <img src="media/banner.png" alt="RVGL Track Importer: race tracks from other games for RVGL" width="100%">
 
+<p>
+  <a href="https://github.com/6up3r/rvgl-track-importer-releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/v/release/6up3r/rvgl-track-importer-releases?label=release&style=for-the-badge&labelColor=1E2229&color=FF8A1F"><img src="https://img.shields.io/github/v/release/6up3r/rvgl-track-importer-releases?label=release&style=for-the-badge&labelColor=161A21&color=C2540A" alt="Latest release"></picture></a>
+  <a href="https://github.com/6up3r/rvgl-track-importer-releases/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/6up3r/rvgl-track-importer-releases/total?label=downloads&style=for-the-badge&labelColor=1E2229&color=5B9BFF"><img src="https://img.shields.io/github/downloads/6up3r/rvgl-track-importer-releases/total?label=downloads&style=for-the-badge&labelColor=161A21&color=1F5FD6" alt="Downloads"></picture></a>
+</p>
+
 <p><a href="https://github.com/6up3r/rvgl-importer-releases#download"><b>Download RVGL Importer</b></a> · <a href="https://6up3r.pages.dev/projects/rvgl/importer/"><b>Project page</b></a> · <a href="https://github.com/6up3r/rvgl-track-importer-releases/releases"><b>Old versions</b></a></p>
 
 <img src="media/hero.gif" alt="One second of each of the 24 games' converted tracks raced in RVGL, oldest game first: Ridge Racer, Destruction Derby, Ridge Racer Revolution, The Need for Speed, Destruction Derby 2, Need for Speed II, TOCA Touring Car Championship, Gran Turismo, Need for Speed III: Hot Pursuit, R4: Ridge Racer Type 4, Ridge Racer High Spec Ver., TOCA 2 Touring Cars, Rollcage, Need for Speed: High Stakes, Test Drive 6, Gran Turismo 2, NASCAR Rumble, Rollcage Stage II, Need for Speed: Porsche Unleashed, Destruction Derby Raw, TOCA World Touring Cars, RC Revenge, RC Revenge Pro, F1 2000 - Championship Edition" width="800">
