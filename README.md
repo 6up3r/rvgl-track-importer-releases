@@ -24,7 +24,7 @@ RVGL Track Importer read your own PlayStation and PlayStation 2 game discs and e
 | [v0.151](https://github.com/6up3r/rvgl-track-importer-releases/releases/tag/v0.151) | The last update: a notice that points to RVGL Importer, then the app closes. It does not convert. An installed copy gets it when it updates itself. |
 | [v0.150](https://github.com/6up3r/rvgl-track-importer-releases/releases/tag/v0.150) | The last version that converts. |
 
-Every version with its notes is under [Releases](https://github.com/6up3r/rvgl-track-importer-releases/releases); what each version converted is in [COMPATIBILITY.md](COMPATIBILITY.md).
+Every version with its notes is under [Releases](https://github.com/6up3r/rvgl-track-importer-releases/releases); what it converted, disc by disc, is in [COMPATIBILITY.md](COMPATIBILITY.md).
 
 <br>
 
